@@ -1,0 +1,11 @@
+Встроенные фотографии — примеры моделей, а не фотографии автомобилей пользователя.
+
+touareg.webp: «0 Volkswagen Touareg III 1.jpg» — Benespit, Wikimedia Commons, CC BY-SA 4.0.
+Оригинал: https://commons.wikimedia.org/wiki/File:0_Volkswagen_Touareg_III_1.jpg
+Лицензия: https://creativecommons.org/licenses/by-sa/4.0/
+Изменения: уменьшено разрешение, перекодировано в WebP.
+
+outback.webp: «2023 Subaru Outback Limited in Magnetite Gray Metallic, front left.jpg» — Mr.choppers, Wikimedia Commons, CC BY-SA 3.0.
+Оригинал: https://commons.wikimedia.org/wiki/File:2023_Subaru_Outback_Limited_in_Magnetite_Gray_Metallic,_front_left.jpg
+Лицензия: https://creativecommons.org/licenses/by-sa/3.0/
+Изменения: уменьшено разрешение, перекодировано в WebP. На фото Outback 2023 (не 2020).

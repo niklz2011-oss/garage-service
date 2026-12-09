@@ -1,0 +1,66 @@
+:root{--page:#eaf0f7;--hero:#122740;--accent:#28527d;--accent2:#506d99;--panel:#fcfdff;--edge:#c6d4e4;--tint:#e5edf9;--ink:#172b42;--light:#bfe6fa;--season-art:url('./winter.svg')}
+body[data-season=spring]{--page:#eaf1e8;--hero:#193c32;--accent:#28624d;--accent2:#45735f;--panel:#fbfdf9;--edge:#c2d3c7;--tint:#e6f2e8;--ink:#18392d;--light:#fbd4d9;--season-art:url('./spring.svg')}
+body[data-season=summer]{--page:#ecf1e9;--hero:#123941;--accent:#15666e;--accent2:#36717c;--panel:#fffdf6;--edge:#c4d4cd;--tint:#e2f1ec;--ink:#133b43;--light:#ffdda0;--season-art:url('./summer.svg')}
+body[data-season=autumn]{--page:#f4ebe5;--hero:#42252c;--accent:#89462d;--accent2:#a06447;--panel:#fffaf4;--edge:#e3c8ba;--tint:#f7e8de;--ink:#4e2a28;--light:#ffd09a;--season-art:url('./autumn.svg')}
+body{background:var(--page);color:var(--ink);-webkit-text-size-adjust:100%}
+main{max-width:1152px;scroll-behavior:smooth}
+header.dashboard{isolation:isolate;position:relative;overflow:hidden;padding:0;border-radius:26px;background:var(--hero);box-shadow:0 22px 52px -30px #102031c0}
+.seasonMast{position:relative;min-height:177px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:25px 30px 22px;background-image:linear-gradient(90deg,#0b161ec5,transparent 76%),var(--season-art);background-size:cover;background-position:center,center 36%}
+.seasonBrand{display:flex;align-items:center;gap:9px;font-size:.73rem;font-weight:700;letter-spacing:.10em;text-transform:uppercase;color:#fff}
+.brandIcon{height:31px;width:31px;display:grid;place-items:center;background:#132932c7;border:1px solid #ecfaff66;border-radius:10px;color:var(--light)}
+.brandIcon svg,.navIcon svg{width:19px;height:19px;display:block}
+.dashboard h1{margin:8px 0 5px;font-size:clamp(38px,7vw,65px);line-height:1;letter-spacing:-.055em}
+.seasonDescription{max-width:37ch;margin:0;font-size:.96rem;font-weight:540;line-height:1.35;color:#fbfdff}
+.seasonControl{min-width:0;background:#14222be8;padding:4px;border-radius:11px;border:1px solid #fff6}
+.seasonControl select{min-height:40px;max-width:100%;background:#14222b;color:#fff;border:0;padding:7px 8px;font-size:.84rem}
+.a11yOnly{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.heroCar{position:relative;display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);margin:0;padding:19px 30px;gap:24px;align-items:center;background:#0c1d2833;border-top:1px solid #fff4}
+.heroCar small{color:var(--light);font-size:.68rem;font-weight:760;letter-spacing:.095em}
+.heroCar strong{display:block;color:white;overflow-wrap:anywhere;margin:5px 0 7px;font-size:clamp(23px,4.8vw,43px);letter-spacing:-.045em;line-height:1.08}
+.heroCar span{display:inline-block;color:#f3f6fb;font-size:.89rem}
+.heroCar figure{margin:0;min-width:0}
+.heroCar figure img{display:block;width:100%;height:auto;max-height:282px;aspect-ratio:16/10;object-fit:contain;background:#09161f;border-radius:14px;border:1px solid #fff3}
+.heroCar figcaption,.heroCar figcaption a{color:#e4edf8;font-size:.74rem}
+.heroCar figcaption{margin-top:6px;line-height:1.4}
+.heroCar .noCarPhoto{font-size:.9rem;line-height:1.45;color:#e4edf8;border:1px dashed #fff5;border-radius:12px;padding:16px}
+.heroCar .noCarPhoto a{color:#fff}
+nav#garageNav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:15px 0 20px}
+#garageNav a{display:flex;align-items:center;gap:11px;min-height:67px;padding:10px;border:1px solid var(--edge);border-radius:15px;background:var(--panel);color:var(--ink);font-size:.94rem;line-height:1.13;text-decoration:none;font-weight:750;box-shadow:0 5px 15px -13px var(--hero)}
+#garageNav a:hover{background:var(--tint);border-color:var(--accent2)}
+#garageNav .navIcon{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:var(--tint);color:var(--accent)}
+#garageNav .navText{overflow-wrap:anywhere}
+#garageNav a small{display:block;margin-top:4px;color:var(--accent);font-size:.73rem;font-weight:580}
+#garageNav a[data-main]{background:var(--accent);color:#fff;border-color:var(--accent)}
+#garageNav a[data-main]:hover{background:var(--hero)}
+#garageNav a[data-main] .navIcon{background:#ffffff24;color:#fff}
+#garageNav a[data-main] small{color:#fff}
+button.primary,button[aria-pressed=true]{background:var(--accent);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+header a:focus-visible,header select:focus-visible{outline-color:var(--light)}
+section{scroll-margin-top:12px;border:1px solid var(--edge);background:var(--panel);padding:18px;border-radius:18px}
+section h2{letter-spacing:-.018em}
+section select{width:100%;max-width:100%;min-width:0}
+section .row>label{max-width:100%;min-width:0}
+section .grid>*{min-width:0}
+.scroll{max-width:100%}
+th{background:var(--tint)}
+.photoTools{margin-top:14px;border-top:1px solid var(--edge);padding-top:12px}
+.photoTools input{width:min(100%,32rem)}
+.installHint{color:var(--accent);font-size:.78rem;text-align:right;margin:12px 0 0}
+@media(max-width:630px){
+ main{padding-inline:12px;padding-top:13px}
+ header.dashboard{border-radius:19px}
+ .seasonMast{min-height:155px;padding:15px 15px 17px;background-position:center,62% 38%}
+ .seasonDescription{font-size:.82rem;max-width:26ch}
+ .seasonBrand{font-size:.65rem}
+ .heroCar{grid-template-columns:minmax(0,1fr);gap:10px;padding:13px 14px}
+ .heroCar figure img{max-height:225px}
+ nav#garageNav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #garageNav a{min-height:57px;gap:7px;padding:7px;font-size:.86rem;border-radius:12px}
+ #garageNav .navIcon{width:30px;height:30px;flex-basis:30px;border-radius:8px}
+ #garageNav a small{display:none}
+ section{padding:13px}
+}
+@media(max-width:345px){.seasonControl select{font-size:.72rem;padding-inline:4px}.seat{display:none}.seasonBrand{letter-spacing:.04em}#garageNav a{font-size:.8rem}}
+@media print{nav,.seasonMast,.heroCar figure,.installHint{display:none!important}.heroCar{color:#111}.heroCar strong,.heroCar small,.heroCar span{color:#111}}
+@media(prefers-reduced-motion:reduce){main{scroll-behavior:auto}}
