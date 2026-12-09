@@ -1,11 +1,11 @@
-:root{--page:#eaf0f7;--hero:#122740;--accent:#28527d;--accent2:#506d99;--panel:#fcfdff;--edge:#c6d4e4;--tint:#e5edf9;--ink:#172b42;--light:#bfe6fa;--season-art:url('./winter.svg')}
-body[data-season=spring]{--page:#eaf1e8;--hero:#193c32;--accent:#28624d;--accent2:#45735f;--panel:#fbfdf9;--edge:#c2d3c7;--tint:#e6f2e8;--ink:#18392d;--light:#fbd4d9;--season-art:url('./spring.svg')}
-body[data-season=summer]{--page:#ecf1e9;--hero:#123941;--accent:#15666e;--accent2:#36717c;--panel:#fffdf6;--edge:#c4d4cd;--tint:#e2f1ec;--ink:#133b43;--light:#ffdda0;--season-art:url('./summer.svg')}
-body[data-season=autumn]{--page:#f4ebe5;--hero:#42252c;--accent:#89462d;--accent2:#a06447;--panel:#fffaf4;--edge:#e3c8ba;--tint:#f7e8de;--ink:#4e2a28;--light:#ffd09a;--season-art:url('./autumn.svg')}
+:root{--page:#eaf0f7;--hero:#122740;--accent:#28527d;--accent2:#506d99;--panel:#fcfdff;--edge:#c6d4e4;--tint:#e5edf9;--ink:#172b42;--light:#bfe6fa;--season-art:url('./winter.webp');--season-y:60%}
+body[data-season=spring]{--page:#eaf1e8;--hero:#193c32;--accent:#28624d;--accent2:#45735f;--panel:#fbfdf9;--edge:#c2d3c7;--tint:#e6f2e8;--ink:#18392d;--light:#fbd4d9;--season-art:url('./spring.webp');--season-y:50%}
+body[data-season=summer]{--page:#ecf1e9;--hero:#123941;--accent:#15666e;--accent2:#36717c;--panel:#fffdf6;--edge:#c4d4cd;--tint:#e2f1ec;--ink:#133b43;--light:#ffdda0;--season-art:url('./summer.webp');--season-y:51%}
+body[data-season=autumn]{--page:#f4ebe5;--hero:#42252c;--accent:#89462d;--accent2:#a06447;--panel:#fffaf4;--edge:#e3c8ba;--tint:#f7e8de;--ink:#4e2a28;--light:#ffd09a;--season-art:url('./autumn.webp');--season-y:57%}
 body{background:var(--page);color:var(--ink);-webkit-text-size-adjust:100%}
 main{max-width:1152px;scroll-behavior:smooth}
 header.dashboard{isolation:isolate;position:relative;overflow:hidden;padding:0;border-radius:26px;background:var(--hero);box-shadow:0 22px 52px -30px #102031c0}
-.seasonMast{position:relative;min-height:177px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:25px 30px 22px;background-image:linear-gradient(90deg,#0b161ec5,transparent 76%),var(--season-art);background-size:cover;background-position:center,center 36%}
+.seasonMast{position:relative;min-height:177px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:25px 30px 22px;background-image:linear-gradient(90deg,#0b161eea,#0b161e66 55%,transparent 88%),var(--local-season-art,var(--season-art));background-size:cover;background-position:center,center var(--season-y,50%)}
 .seasonBrand{display:flex;align-items:center;gap:9px;font-size:.73rem;font-weight:700;letter-spacing:.10em;text-transform:uppercase;color:#fff}
 .brandIcon{height:31px;width:31px;display:grid;place-items:center;background:#132932c7;border:1px solid #ecfaff66;border-radius:10px;color:var(--light)}
 .brandIcon svg,.navIcon svg{width:19px;height:19px;display:block}
@@ -50,7 +50,7 @@ th{background:var(--tint)}
 @media(max-width:630px){
  main{padding-inline:12px;padding-top:13px}
  header.dashboard{border-radius:19px}
- .seasonMast{min-height:155px;padding:15px 15px 17px;background-position:center,62% 38%}
+ .seasonMast{min-height:155px;padding:15px 15px 17px;background-position:center,62% var(--season-y,50%)}
  .seasonDescription{font-size:.82rem;max-width:26ch}
  .seasonBrand{font-size:.65rem}
  .heroCar{grid-template-columns:minmax(0,1fr);gap:10px;padding:13px 14px}
@@ -64,3 +64,11 @@ th{background:var(--tint)}
 @media(max-width:345px){.seasonControl select{font-size:.72rem;padding-inline:4px}.seat{display:none}.seasonBrand{letter-spacing:.04em}#garageNav a{font-size:.8rem}}
 @media print{nav,.seasonMast,.heroCar figure,.installHint{display:none!important}.heroCar{color:#111}.heroCar strong,.heroCar small,.heroCar span{color:#111}}
 @media(prefers-reduced-motion:reduce){main{scroll-behavior:auto}}
+
+.seasonPhotoTools{margin:0;padding:0 26px;background:#0c1d2844;color:#f5f9ff;border-top:1px solid #fff2}
+.seasonPhotoTools summary{min-height:37px;padding:8px 0;font-size:.84rem;color:#f0f6ff}
+.seasonPhotoTools a{color:#edf7ff}.seasonPhotoTools label{font-size:.88rem;display:block}
+.seasonPhotoTools input{width:min(100%,350px);display:block;margin-top:4px;background:#fff;color:#172b42}
+.seasonPhotoTools button{color:#172b42;margin-top:7px}.seasonPhotoTools p{font-size:.8rem;color:#f4f8ff;margin:6px 0}
+.seasonPhotoCredit{padding:0 0 8px;font-size:.75rem}
+@media(max-width:630px){.seasonPhotoTools{padding-inline:14px}}
