@@ -1,4 +1,4 @@
-const cacheName='garage-shell-v8';
+const cacheName='garage-shell-v9';
 const main=['./','./app.webmanifest','./icon-192.png','./icon-512.png','./photos/touareg.webp','./photos/outback.webp','./themes/panel.css','./themes/seasons.js','./themes/winter.webp','./themes/spring.webp','./themes/summer.webp','./themes/autumn.webp','./themes/credits.html','./ocr/parser.js','./ocr/validate-doc.js','./ocr/import.js','./ocr/sts.js','./ocr/sts-ui.js'];
 const optional=['./ocr/tesseract.min.js','./ocr/worker.min.js','./ocr/tesseract-core-lstm.wasm.js','./ocr/rus.traineddata.gz','./ocr/eng.traineddata.gz'];
 const urls=new Set([...main,...optional].map(x=>new URL(x,registration.scope).href));
